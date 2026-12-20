@@ -68,7 +68,7 @@ I specialise in environments where **uptime, predictability, and graceful failur
 
 <p align="center">
   <!-- Streak Stats with cache busting -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aash-gates&theme=tokyonight&hide_border=true&cache_seconds=0&v=1" width="85%" alt="GitHub Streak Stats" />
+  <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=aash-gates&theme=vue-dark&border_radius=7.6&short_numbers=true" alt="GitHub Streak" /></a>
 </p>
 
 <p align="center">
